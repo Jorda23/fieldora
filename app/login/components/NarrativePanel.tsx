@@ -99,7 +99,7 @@ export function NarrativePanel() {
                 lineHeight: 1,
               }}
             >
-              AssetHub
+              Fieldora
             </Typography>
 
             <Typography
@@ -207,7 +207,7 @@ export function NarrativePanel() {
             letterSpacing: "inherit",
           }}
         >
-          © {new Date().getFullYear()} AssetHub Digital
+          © {new Date().getFullYear()} Fieldora
         </Typography>
       </Box>
     </Box>

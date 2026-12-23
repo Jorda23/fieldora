@@ -15,7 +15,7 @@ export function SidebarHeader() {
           lineHeight: 1,
         }}
       >
-        AssetHub
+        Fieldora
       </Typography>
 
       <Typography

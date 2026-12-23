@@ -1172,7 +1172,7 @@ function SummaryCard({ config, accent }: { config: WorkspaceConfig; accent: stri
             textTransform: "uppercase",
           }}
         >
-          Powered by AssetHub
+          Powered by Fieldora
         </Typography>
       </Box>
     </GlassCard>

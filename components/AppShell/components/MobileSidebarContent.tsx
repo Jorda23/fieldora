@@ -45,7 +45,7 @@ export function MobileSidebarContent({ active, onClose }: Readonly<MobileSidebar
               lineHeight: 1,
             }}
           >
-            AssetHub
+            Fieldora
           </Typography>
 
           <Typography

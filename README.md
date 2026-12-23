@@ -1,73 +1,38 @@
-# Enterprise Hub
+# Fieldora
 
-Enterprise Hub is a responsive business management dashboard built with Next.js.  
-It includes independent modules for managing hardware store sales, basic grain sales, and property payment tracking.
+Fieldora is a business management workspace for keeping day-to-day sales, inventory, and property payments in one place. Its dashboard brings together activity across a hardware store, basic grains, and land sales, with dedicated tools for checkout, records, and reporting.
 
-## Features
+## What you can do
 
-- Responsive dashboard layout
-- Mobile sidebar and bottom navigation
-- Hardware store sales module
-- Basic grains inventory and sales module
-- Property and land payment management module
-- Sales history and payment tracking
-- Inventory control with stock indicators
-- Modern UI built with Material UI
-- Deployed on Vercel
+- **Review the business dashboard:** see sales and inventory summaries, category totals, cash flow, recent activity, low-stock alerts, and upcoming property payment commitments.
+- **Manage hardware and grain inventory:** add and edit products, set prices and stock thresholds, monitor quantities, and register sales.
+- **Run point of sale:** create hardware or grain invoices from available inventory, record payments, and generate invoice PDFs.
+- **Track land and property payments:** associate properties with buyers, record payments, and follow balances and account status.
+- **Find and analyze records:** browse sales and payment history, filter transactions, and view reports for sales, inventory, and business performance.
+- **Work across screen sizes:** use the responsive workspace with desktop navigation and mobile navigation.
 
-## Modules
+## Technology
 
-### Dashboard
+- Next.js 16 and React 19
+- TypeScript
+- Material UI
+- TanStack Query
+- Vitest
 
-The main dashboard provides a general overview of the business, including sales, inventory status, pending payments, and activity summaries.
+## Getting started
 
-### Hardware Store
-
-The hardware module allows users to:
-
-- Manage products
-- Control quantities and stock
-- Register sales
-- Calculate totals automatically
-- Generate a sales history
-
-### Basic Grains
-
-The grains module works independently from the hardware module and allows users to:
-
-- Manage grain inventory
-- Register grain sales
-- Control quantities and prices
-- Track transaction history
-
-### Real Estate / Properties
-
-The property module allows users to:
-
-- Register lands or properties
-- Associate each property with a buyer
-- Register partial payments
-- Track payment dates
-- View pending balances
-- Monitor account status such as:
-  - Up to date
-  - Pending
-  - Late
-  - Fully paid
-
-## Tech Stack
-
-- [Next.js](https://nextjs.org/)
-- [React](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Material UI](https://mui.com/)
-- [React Icons](https://react-icons.github.io/react-icons/)
-- [Vercel](https://vercel.com/)
-
-## Getting Started
-
-Install dependencies:
+Install dependencies and start the development server:
 
 ```bash
-npm install
+pnpm install
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view Fieldora.
+
+To create and run a production build:
+
+```bash
+pnpm build
+pnpm start
 ```

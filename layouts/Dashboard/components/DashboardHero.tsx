@@ -64,7 +64,7 @@ export function DashboardHero() {
         <Box sx={{ minWidth: 0 }}>
           <Chip
             icon={<FaHome size={11} />}
-            label="AssetHub Control Center"
+            label="Fieldora · Centro de control"
             size="small"
             sx={{
               mb: 1.3,

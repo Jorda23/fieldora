@@ -58,7 +58,7 @@ export function MobileTopbar({ onOpenMenu }: Readonly<MobileTopbarProps>) {
               lineHeight: 1,
             }}
           >
-            AssetHub
+            Fieldora
           </Typography>
 
           <Typography
