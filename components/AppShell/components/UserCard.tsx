@@ -17,7 +17,7 @@ const roleLabels: Record<string, string> = {
 
 export function UserCard() {
   const [username, setUsername] = useState("Usuario");
-  const [roleLabel, setRoleLabel] = useState("Asset Hub");
+  const [roleLabel, setRoleLabel] = useState("Fieldora");
 
   useEffect(() => {
     const savedUsername = localStorage.getItem("username") ?? sessionStorage.getItem("username");

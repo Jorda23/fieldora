@@ -65,7 +65,7 @@ export function RoleDestinationSelector() {
             <Typography
               sx={{ color: colors.primary, fontSize: 11, fontWeight: 900, letterSpacing: ".12em" }}
             >
-              ASSET HUB · ACCESOS
+              FIELDORA · ACCESOS
             </Typography>
             <Typography sx={{ mt: 0.5, fontSize: 28, fontWeight: 950 }}>
               ¿A qué módulo vas?

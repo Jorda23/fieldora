@@ -137,7 +137,7 @@ function CashierSelector() {
             <Typography
               sx={{ color: colors.primary, fontSize: 11, fontWeight: 900, letterSpacing: ".12em" }}
             >
-              ASSET HUB · PUNTO DE VENTA
+              FIELDORA · PUNTO DE VENTA
             </Typography>
             <Typography sx={{ mt: 0.5, fontSize: 28, fontWeight: 950 }}>
               Selecciona una caja

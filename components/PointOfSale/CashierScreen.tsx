@@ -299,7 +299,7 @@ export function CashierScreen({
                 color: palette.blue,
               }}
             >
-              ASSET HUB · PUNTO DE VENTA
+              FIELDORA · PUNTO DE VENTA
             </Typography>
             <Typography
               component="h1"

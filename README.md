@@ -1,6 +1,12 @@
 # Fieldora
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/375ceaea-4f29-4301-bd98-e0997e3d01aa/deploy-status)](https://app.netlify.com/projects/fieldora-ingenium/deploys)
+
 Fieldora is a business management workspace for keeping day-to-day sales, inventory, and property payments in one place. Its dashboard brings together activity across a hardware store, basic grains, and land sales, with dedicated tools for checkout, records, and reporting.
+
+## App preview
+
+![Fieldora sign-in screen](public/fieldora-login.png)
 
 ## What you can do
 

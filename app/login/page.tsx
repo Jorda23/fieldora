@@ -92,7 +92,7 @@ export default function LoginPage() {
                 mb: 1.1,
               }}
             >
-              Acceso a Asset Hub
+              Acceso a Fieldora
             </Typography>
 
             <Typography
